@@ -123,66 +123,12 @@ developer.buildGreatApps();</code></pre>
 
 ## 🚀 Featured Projects
 
-### 🐾 PetJo – Pet Adoption App
-
-- Integrated **Supabase Auth, Database & Storage** for secure user accounts, pet listings, and image management
-- Implemented **Geolocator & Google Maps** to display pet locations and help users find nearby pets
-- Designed the full UI in **Figma** and implemented it in Flutter for a clean, consistent experience
-- Features: login & registration, pet posting/editing with images, location display, WhatsApp contact for adoption
-- **Tools:** Flutter · Dart · Supabase · Provider · Google Maps API · Geolocator · MVC · Figma
-
-### 🛒 QuickShop App – Flutter E-Commerce
-
-- Fully functional e-commerce app with **Flutter & MVC architecture**, dynamic data via **DummyJSON REST API**, and **Provider** state management
-- Multi-language localization and persistent user preferences via **Shared Preferences**
-- Firebase Authentication and Firestore for user data, with a focus on clean code and seamless interaction
-- **Tools:** Flutter · Dart · Provider · REST API · Localization · Shared Preferences · Firebase Auth & Firestore
-- 🔗 [View on GitHub](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/QuickShop)
-
-### 🎮 Game Hub – React.js Web Application
-
-- Responsive React website showcasing gaming news and favorites, built as a collaborative team project
-- Reusable components with modular architecture and client-side routing for efficient navigation
-- Focused on scalability, maintainability, and UI consistency
-- **Tools:** React.js · JavaScript · HTML · CSS · GitHub
-- 🔗 [GitHub](https://github.com/Game-Hub)
-
-## 📜 Courses & Certifications
-
-- **Front-End Web Development Course** — HTUx, Al Hussein Technical University · `Jan 2025 – Jun 2025`
-  Dynamic UIs with React.js, responsive interactive websites with HTML, CSS & JavaScript
-- **Front-End Development with React.js and JavaScript** — Luminus Technical · `Sep 2023 – Oct 2023`
-- **Cyber Warriors** — National Cyber Security Center of Jordan · `Jun 2024`
-  40 hours of hands-on training: CTF challenges, network security, cryptography, web exploitation, ethical hacking
-- **Arduino Workshop** — Luminus Technical University College · `Mar 2024`
-  Embedded systems fundamentals with hands-on Arduino hardware
-- **Metaverse Platforms Seminar** · `Dec 2024`
-  Metaverse fundamentals, programming & design tools — presented by Eng. Thaer Al-Fararjah
+- 🛒 [**QuickShop**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/QuickShop) — Flutter e-commerce app
+- 💡 [**IdeaVault**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/IdeaVault) — App for saving and organizing ideas
+- 🌦️ [**AtmosScan**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/AtmosScan) — Weather application
+- 🛍️ [**Shop_Market**](https://github.com/Mohammad-Abu-Alhayjaa/Shop_Market) — Flutter shopping app
 
 ## 🗣️ Languages
 
-- 🇯🇴 **Arabic:** Native
-- 🇬🇧 **English:** Proficient (Reading, Writing & Speaking)
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mohammad-Abu-Alhayjaa&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Abu-Alhayjaa&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
-</div>
-
-<div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Mohammad-Abu-Alhayjaa&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</div>
-
-### 🔝 Top Contributed Repo
-
-<div align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=Mohammad-Abu-Alhayjaa&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&hide_border=true" alt="Top Contributed Repo"/>
-</div>
-
----
-
-<div align="center">
-  <img src="https://visitcount.itsvg.in/api?id=Mohammad-Abu-Alhayjaa&icon=6&color=0" alt="Visit Count"/>
-</div>
+- **Arabic:** Native
+- **English:** Proficient (Reading, Writing & Speaking)
