@@ -1,87 +1,67 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=200&section=header&text=Mohammad%20Abu-Alhayjaa&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Software%20Engineer%20%7C%20Flutter%20Developer%20%7C%20Amman%2C%20Jordan&descAlignY=58" width="100%" alt="Mohammad Abu-Alhayjaa"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:2a0a4a,100:02569B&height=210&section=header&text=Mohammad%20Abu-Alhayjaa&fontSize=44&fontColor=ffffff&fontAlignY=32&desc=PRESS%20START%20%E2%80%A2%20PLAYER%201%20%E2%80%A2%20FLUTTER%20DEVELOPER&descAlignY=56&descFontColor=00e5ff" width="100%" alt="Mohammad Abu-Alhayjaa"/>
 </div>
 
 <p align="center">
-  <a href="https://github.com/Mohammad-Abu-Alhayjaa">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=02569B&center=true&vCenter=true&width=620&lines=Software+Engineer+%26+Flutter+Developer;Building+15%2B+Flutter+applications;Clean+Architecture+%7C+APIs+%7C+Performance;From+Figma+design+to+real+product" alt="Typing SVG"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2400&pause=700&color=00E5FF&center=true&vCenter=true&width=640&lines=%F0%9F%95%B9%EF%B8%8F+INSERT+COIN+TO+CONTINUE...;LVL+UP%3A+Flutter+%7C+Dart+%7C+Clean+Architecture;QUEST%3A+Build+15%2B+production-level+apps;BOSS+FIGHT%3A+Performance+%7C+APIs+%7C+UI%2FUX" alt="Press Start"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter_Developer-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter Developer"/>
-  <img src="https://img.shields.io/badge/Software_Engineer-2ea44f?style=for-the-badge" alt="Software Engineer"/>
-  <img src="https://img.shields.io/badge/Open_to_Work-238636?style=for-the-badge&logo=code&logoColor=white" alt="Open to Work"/>
-  <img src="https://img.shields.io/badge/Amman%2C_Jordan-E34F26?style=for-the-badge&logo=google-maps&logoColor=white" alt="Amman, Jordan"/>
+  <img src="https://img.shields.io/badge/PLAYER_1-FF2E88?style=for-the-badge&logo=gamepad&logoColor=white" alt="Player 1"/>
+  <img src="https://img.shields.io/badge/CLASS-Flutter_Developer-A855F7?style=for-the-badge&logo=flutter&logoColor=white" alt="Class"/>
+  <img src="https://img.shields.io/badge/STATUS-Open_to_Work-00E5FF?style=for-the-badge&logo=code&logoColor=black" alt="Status Open to Work"/>
+  <img src="https://img.shields.io/badge/SERVER-Amman%2C_Jordan-238636?style=for-the-badge&logo=google-maps&logoColor=white" alt="Server Amman"/>
 </p>
 
 <div align="center">
-
-```text
-$ whoami
-> mohammad.abu-alhayjaa — Software Engineer | Flutter Developer
-
-$ cat mission.txt
-> "I strive to write clean code and follow development
->  best practices to ensure a high-quality product."
-```
-
+  <img src="https://github-profile-trophy.vercel.app/?username=Mohammad-Abu-Alhayjaa&theme=dracula&no-frame=true&column=4&margin-w=15" alt="Trophies"/>
 </div>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>&lt;// About_Me /&gt;</code></h3>
-      <p>Software Engineer and Mobile App Developer specializing in <b>Flutter, Dart &amp; Java</b>, with experience building responsive, high-performance cross-platform applications — front-end interfaces, API integrations, and clean, maintainable code following modern best practices.</p>
-
-```text
-$ ./about --detailed
-
-🎓 education  → International High Diploma in Software Engineering
-                Luminus Technical University College (2023–2025) · GPA 3.0/4.0
-💼 experience → Flutter Trainee @ DigiSkills & Ministry of Digital Economy
-                (Jul–Nov 2025)
-📱 shipped    → 15+ Flutter applications with Firebase & modern UI/UX
-🗺️  maps      → Integrated Google Maps API with optimized UI
-🌐 also       → Web apps with React.js, JavaScript & PHP
-🤝 mindset    → Team player · problem-solver · clean-code advocate
-```
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>&lt;// What_I_Do_Best /&gt;</code></h3>
-      <ul>
-        <li>📱 Cross-platform apps with <b>Flutter &amp; Dart</b></li>
-        <li>🧱 Clean / MVC architecture &amp; scalable state management (<b>Provider, GetX</b>)</li>
-        <li>🔌 REST API, <b>Firebase &amp; Supabase</b> integrations (Auth, Database, Storage)</li>
-        <li>🎨 Full UI in Figma → pixel-perfect Flutter implementation</li>
-        <li>🌍 Multi-language localization &amp; user preferences</li>
-        <li>⚡ Performance-optimized, responsive user experiences</li>
-      </ul>
-
-```dart
-import 'developer.dart';
-
-void main() {
-  final developer = Developer(
-    name: 'Mohammad Abu-Alhayjaa',
-    title: 'Software Engineer | Flutter Developer',
-    location: 'Amman, Jordan',
-    education: 'High Diploma in Software Engineering',
-    stack: ['Flutter', 'Dart', 'Java', 'React.js', 'Firebase'],
-    apis: ['REST API', 'Google Maps', 'Supabase'],
-    languages: ['Arabic (Native)', 'English (Proficient)'],
-  );
-
-  developer.buildGreatApps(); // clean code only ✨
-}
-```
-    </td>
-  </tr>
-</table>
 
 ---
 
-## <code>// 01. Socials</code>
+## 🎮 <code>// CHARACTER_CARD</code>
+
+|                |                                                                            |
+| :--- | :--- |
+| 🪪 **NAME** | Mohammad Abu-Alhayjaa |
+| ⚔️ **CLASS** | Software Engineer · Flutter Developer |
+| 🌍 **ORIGIN** | Amman, Jordan |
+| 🎓 **BACKGROUND** | High Diploma in Software Engineering — Luminus Technical University College (2023–2025) · GPA 3.0/4.0 |
+| 🕹️ **CURRENT QUEST** | Flutter Trainee @ DigiSkills & Ministry of Digital Economy (Jul–Nov 2025) |
+| 🗣️ **LANGUAGES** | Arabic (Native) · English (Proficient) |
+
+> *"Software Engineer and Mobile App Developer specializing in Flutter, Dart & Java — building responsive, high-performance cross-platform apps with clean, maintainable code."*
+
+### 🌟 <code>// ACHIEVEMENTS_UNLOCKED</code>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/🏆_15%2B_Flutter_Apps_Built-A855F7?style=for-the-badge" alt="15+ Flutter Apps"/>
+  <img src="https://img.shields.io/badge/🗺️_Google_Maps_API_Mastered-FF2E88?style=for-the-badge" alt="Google Maps API"/>
+  <img src="https://img.shields.io/badge/🎓_High_Diploma_GPA_3.0-00E5FF?style=for-the-badge&logoColor=black" alt="High Diploma"/>
+  <img src="https://img.shields.io/badge/🔌_Firebase_%2B_Supabase_Pro-238636?style=for-the-badge" alt="Firebase Supabase"/>
+</p>
+
+---
+
+## 🕹️ <code>// SKILL_TREE</code>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,java,react,js,php,html,css,firebase,supabase,nodejs,git,github,figma&theme=dark&perline=14" alt="Skill Tree"/>
+</p>
+
+```text
+⚔️  MAIN WEAPON ....... Flutter · Dart · Java
+🛡️  DEFENSE ........... Clean Architecture · MVC · OOP
+🔮  MAGIC / APIS ...... REST API · Google Maps · Firebase · Supabase
+🎨  VISUAL FX ......... Figma → UI/UX in Flutter · Localization
+🌐  SIDE QUEST ........ React.js · JavaScript · PHP · Node.js
+🧠  CONCEPTS .......... Algorithms & Data Structures · Problem Solving
+🤝  PARTY SKILLS ...... Teamwork · Time Management
+```
+
+---
+
+## 💾 <code>// SAVE_POINTS</code> — Socials
 
 <p align="left">
   <a href="https://linkedin.com/in/mohammad-abu-alhayjaa" target="_blank">
@@ -95,56 +75,63 @@ void main() {
   </a>
 </p>
 
-## <code>// 02. Tech_Stack</code>
+---
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,java,react,js,php,html,css,firebase,supabase,nodejs,git,github,figma&theme=dark&perline=14" alt="Tech Stack"/>
-</p>
+## 👾 <code>// GAME_HISTORY</code>
 
-```text
-languages/    Dart · Java · JavaScript · PHP · HTML · CSS
-frameworks/   Flutter · React.js · Node.js
-backend/      Firebase · Supabase · MySQL
-integrations/ Google Maps API · Firebase APIs · Supabase APIs · REST APIs (DummyJSON)
-concepts/     Algorithms & Data Structures · OOP · MVC Architecture · UI/UX Principles · Problem Solving
-tools/        Git · GitHub · Figma
-soft-skills/  Teamwork · Time Management · Problem Solving
-```
+<details open>
+<summary><code>🎓 QUEST 01 — EDUCATION · Luminus Technical University College (2023–2025)</code></summary>
 
-## <code>// 03. Experience_&_Education</code>
+- International High Diploma in Software Engineering
+- Graduated with grade of **Very Good — GPA: 3.0/4.0**
 
-> ### 💼 `Work Experience`
-> **Flutter Mobile Application Development Trainee** — DigiSkills & Ministry of Digital Economy
-> *in cooperation with Luminus Technical University College* · `Jul 2025 – Nov 2025`
+</details>
+
+<details open>
+<summary><code>💼 QUEST 02 — TRAINING · DigiSkills & Ministry of Digital Economy (Jul–Nov 2025)</code></summary>
 
 - Intensive Flutter & Dart program; built production-level apps with Firebase and GetX state management
 - Integrated Google Maps API and implemented responsive, performance-optimized UI
 - Developed over **15 Flutter applications** using Firebase and modern UI/UX principles
 - Emphasized clean architecture and scalable state management following Flutter's latest stable guidelines
 
-> ### 🎓 `Education`
-> **International High Diploma in Software Engineering** — Luminus Technical University College · `March 2023 – May 2025`
->
-> Graduated with grade of **Very Good — GPA: 3.0/4.0**
+</details>
 
-## <code>// 04. Featured_Projects</code>
+---
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| 🛒 [**QuickShop**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/QuickShop) | Flutter e-commerce app | `Flutter` `Dart` |
-| 💡 [**IdeaVault**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/IdeaVault) | App for saving and organizing ideas | `Flutter` `Dart` |
-| 🌦️ [**AtmosScan**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/AtmosScan) | Weather application | `Flutter` `Dart` |
-| 🛍️ [**Shop_Market**](https://github.com/Mohammad-Abu-Alhayjaa/Shop_Market) | Flutter shopping app | `Flutter` `Dart` |
+## 🏁 <code>// SELECT_YOUR_STAGE</code> — Featured Projects
 
-## <code>// 05. Languages</code>
+| Stage | Mission | Enter |
+| :---: | :--- | :---: |
+| 🎯 **STAGE 01** | 🛒 [**QuickShop**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/QuickShop) — Flutter e-commerce app | ▶️ |
+| 🎯 **STAGE 02** | 💡 [**IdeaVault**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/IdeaVault) — Save & organize your ideas | ▶️ |
+| 🎯 **STAGE 03** | 🌦️ [**AtmosScan**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/AtmosScan) — Weather application | ▶️ |
+| 🎯 **STAGE 04** | 🛍️ [**Shop_Market**](https://github.com/Mohammad-Abu-Alhayjaa/Shop_Market) — Flutter shopping app | ▶️ |
 
-| Language | Level | Proficiency |
-| :--- | :--- | :--- |
-| 🇯🇴 Arabic | Native | `██████████` 100% |
-| 🇬🇧 English | Proficient (Reading, Writing & Speaking) | `████████░░` 80% |
+---
+
+## 📊 <code>// POWER_STATS</code>
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mohammad-Abu-Alhayjaa&theme=dracula&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Abu-Alhayjaa&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohammad-Abu-Alhayjaa&theme=dracula&hide_border=true&area=true&bg_color=0d1117&color=00e5ff&line=a855f7&point=ff2e88" alt="Activity Graph"/>
+</div>
 
 ---
 
 <p align="center">
-  <code>$ git commit -m "thanks-for-visiting" && git push origin main ✨</code>
+  <img src="https://img.shields.io/badge/🇯🇴_Arabic-Native-FF2E88?style=for-the-badge" alt="Arabic Native"/>
+  <img src="https://img.shields.io/badge/🇬🇧_English-Proficient-A855F7?style=for-the-badge" alt="English Proficient"/>
 </p>
+
+<p align="center">
+  <code>★ GAME SAVED — THANKS FOR PLAYING ★</code>
+</p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,55:2a0a4a,100:0d1117&height=100&section=footer&fontSize=20&fontColor=ffffff&text=GAME%20OVER%3F%20NEVER.%20JUST%20LEVEL%20UP.&fontAlignY=60" width="100%" alt="Footer"/>
+</div>
