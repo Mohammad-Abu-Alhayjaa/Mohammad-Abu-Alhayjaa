@@ -1,57 +1,41 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:2a0a4a,100:02569B&height=210&section=header&text=Mohammad%20Abu-Alhayjaa&fontSize=44&fontColor=ffffff&fontAlignY=32&desc=FLUTTER%20DEVELOPER%20%E2%80%A2%20DART%20%E2%80%A2%20MOBILE%20APPS%20%E2%80%A2%20AMMAN&descAlignY=56&descFontColor=00e5ff" width="100%" alt="Mohammad Abu-Alhayjaa"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=210&section=header&text=Mohammad%20Abu-Alhayjaa&fontSize=44&fontColor=ffffff&fontAlignY=32&desc=Flutter%20Developer%20%7C%20Dart%20%7C%20Mobile%20App%20Development%20%7C%20Amman%2C%20Jordan&descAlignY=58" width="100%" alt="Mohammad Abu-Alhayjaa"/>
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2400&pause=700&color=00E5FF&center=true&vCenter=true&width=640&lines=%F0%9F%93%B1+Building+cross-platform+Flutter+apps;15%2B+mobile+apps+built+with+Flutter+%26+Dart;Provider+%7C+GetX+%7C+Firebase+%7C+Supabase;Figma+UI+%E2%86%92+Pixel-perfect+Flutter+code" alt="Flutter Developer"/>
+  <a href="https://github.com/Mohammad-Abu-Alhayjaa">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=02569B&center=true&vCenter=true&width=640&lines=Building+cross-platform+mobile+apps+with+Flutter;15%2B+Flutter+applications+built+with+Dart;Provider+%7C+GetX+%7C+Firebase+%7C+Supabase;Figma+UI+%E2%86%92+Pixel-perfect+Flutter+code" alt="Flutter Developer"/>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📱_Flutter_Developer-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter Developer"/>
+  <img src="https://img.shields.io/badge/Flutter_Developer-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter Developer"/>
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
   <img src="https://img.shields.io/badge/Android_%2B_iOS-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android and iOS"/>
-  <img src="https://img.shields.io/badge/STATUS-Open_to_Work-00E5FF?style=for-the-badge&logo=code&logoColor=black" alt="Open to Work"/>
+  <img src="https://img.shields.io/badge/Open_to_Work-238636?style=for-the-badge" alt="Open to Work"/>
 </p>
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Mohammad-Abu-Alhayjaa&theme=dracula&no-frame=true&column=4&margin-w=15" alt="Trophies"/>
-</div>
+## 👋 About Me
 
----
+Software Engineer and **Mobile App Developer** specializing in **Flutter, Dart & Java** — experienced in building front-end interfaces, integrating APIs, and developing responsive, high-performance cross-platform applications (Android & iOS) with clean, maintainable code following modern best practices.
 
-## 🎮 <code>// PLAYER_CARD</code>
+- 🎓 **International High Diploma in Software Engineering** — Luminus Technical University College (2023–2025), GPA: 3.0/4.0
+- 💼 **Flutter Mobile Application Development Trainee** — DigiSkills & Ministry of Digital Economy (Jul–Nov 2025)
+- 📱 Developed over **15 Flutter applications** using Firebase and modern UI/UX design principles
+- 🗺️ Integrated **Google Maps API** and implemented responsive, performance-optimized UI
+- 🌐 Also build web applications with **React.js, JavaScript & PHP**
+- 🤝 Team player with a passion for solving technical problems and creating smart solutions that meet user needs
 
-|                |                                                                            |
-| :--- | :--- |
-| 🪪 **PLAYER** | Mohammad Abu-Alhayjaa |
-| 📱 **MAIN CLASS** | **Flutter Developer** — Mobile App Developer |
-| ⚔️ **MAIN WEAPON** | **Flutter · Dart** |
-| 🎯 **SPECIALTY** | Cross-platform mobile apps, REST APIs, Firebase & Supabase, responsive UI/UX |
-| 🌍 **BASE / SERVER** | Amman, Jordan |
-| 🎓 **TRAINING** | Flutter Trainee @ DigiSkills & Ministry of Digital Economy (Jul–Nov 2025) |
-| 🏆 **SHIPPED** | **15+ Flutter applications** built during training |
-| 🗣️ **LANGUAGES** | Arabic (Native) · English (Proficient) |
+**What I do best:**
 
-> *"Mobile App Developer specializing in Flutter, Dart & Java — building responsive, high-performance cross-platform applications with clean, maintainable code and modern UI/UX."*
+- 📱 Cross-platform mobile apps with **Flutter & Dart**
+- 🧱 Clean / MVC architecture and scalable state management (**Provider, GetX**)
+- 🔌 REST API, **Firebase & Supabase** integrations (Auth, Database, Storage)
+- 🎨 Full UI design in Figma → pixel-perfect Flutter implementation
+- 🌍 Multi-language localization and persistent user preferences
+- ⚡ Performance-optimized, responsive user experiences
 
-### 🌟 <code>// ACHIEVEMENTS_UNLOCKED</code>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/📱_15%2B_Mobile_Apps_Built-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="15+ Mobile Apps"/>
-  <img src="https://img.shields.io/badge/🗺️_Google_Maps_API-FF2E88?style=for-the-badge" alt="Google Maps API"/>
-  <img src="https://img.shields.io/badge/🔥_Firebase_Pro-A855F7?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/>
-  <img src="https://img.shields.io/badge/⚡_Supabase_Integ-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase"/>
-</p>
-
----
-
-## 📱 <code>// MOBILE_DEV_SETUP</code>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,figma,git,github&theme=dark&perline=7" alt="Flutter Mobile Stack"/>
-</p>
-
-### 🗂️ <code>// main.dart — how I build apps</code>
+### 📱 How I build apps — `main.dart`
 
 ```dart
 import 'package:flutter/material.dart';
@@ -76,40 +60,15 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Built with Flutter 💙',
+      title: 'Built with Flutter',
       theme: ThemeData(useMaterial3: true),
-      home: const HomePage(), // responsive & performance-optimized
+      home: const HomePage(),
     );
   }
 }
 ```
 
-### 🌳 <code>// MOBILE_SKILL_TREE</code>
-
-```text
-📱 PLATFORM .......... Android & iOS — one Flutter codebase
-🎨 UI DEVELOPMENT .... Responsive, modern UI/UX · Figma → Flutter
-🧠 STATE MANAGEMENT .. Provider · GetX
-🏗️  ARCHITECTURE ..... Clean Architecture · MVC · OOP
-🔥 BACKEND ........... Firebase (Auth · Firestore · Storage)
-⚡ BACKEND ........... Supabase (Auth · Database · Storage)
-🗺️  LOCATION ......... Google Maps API · Geolocator
-🔌 APIs .............. REST APIs (DummyJSON) · Firebase APIs · Supabase APIs
-🌍 FEATURES .......... Localization · Shared Preferences · Image upload
-🛠️  TOOLS ............ Git · GitHub · Figma
-```
-
-### 💻 <code>// ALSO_IN_THE_LOADOUT</code>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,react,js,php,html,css,nodejs&theme=dark&perline=7" alt="Also Java React JS PHP"/>
-</p>
-
-> Java · React.js · JavaScript · PHP · HTML · CSS · Node.js — for web apps when the mission requires it.
-
----
-
-## 💾 <code>// SAVE_POINTS</code> — Socials
+## 🌐 Connect With Me
 
 <p align="left">
   <a href="https://linkedin.com/in/mohammad-abu-alhayjaa" target="_blank">
@@ -123,85 +82,113 @@ class MyApp extends StatelessWidget {
   </a>
 </p>
 
----
+## 💻 Tech Stack
 
-## 🏁 <code>// SELECT_YOUR_STAGE</code> — Featured Mobile Apps
+**Mobile Development — Primary Stack**
 
-<details open>
-<summary><code>🐾 STAGE 01 — PetJo · Pet Adoption App (Flutter)</code></summary>
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,figma,git,github&theme=light&perline=7" alt="Flutter Mobile Stack"/>
+</p>
 
-- 🔐 **Supabase Auth, Database & Storage** — secure accounts, pet listings & image management
-- 📍 **Geolocator + Google Maps** — show pet locations and find nearby pets
-- 🎨 Full UI designed in **Figma**, implemented in Flutter for a clean, consistent UX
-- ✨ Login/registration · pet posting & editing with images · WhatsApp contact for adoption
-- **Stack:** `Flutter` `Dart` `Supabase` `Provider` `Google Maps API` `Geolocator` `MVC` `Figma`
+**Also Experienced With**
 
-</details>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,react,js,php,html,css,nodejs&theme=light&perline=7" alt="Java React JavaScript PHP"/>
+</p>
 
-<details open>
-<summary><code>🛒 STAGE 02 — QuickShop · E-Commerce App (Flutter)</code></summary>
+```text
+Mobile            Flutter · Dart · Android & iOS
+State Management  Provider · GetX
+Backend           Firebase (Auth · Firestore · Storage) · Supabase (Auth · Database · Storage)
+APIs              REST APIs (DummyJSON) · Google Maps API · Geolocator
+Architecture      Clean Architecture · MVC · OOP
+Design            Figma · UI/UX Principles · Localization
+Web (also)        React.js · JavaScript · PHP · Node.js · HTML · CSS
+Concepts          Algorithms & Data Structures · Problem Solving
+Tools             Git · GitHub · Figma
+Soft Skills       Teamwork · Time Management · Problem Solving
+```
 
-- 🛍️ Fully functional e-commerce app with **Flutter & MVC architecture**
-- 🔌 Dynamic products via **DummyJSON REST API** + **Provider** state management
-- 🌍 Multi-language localization + persistent preferences via **Shared Preferences**
-- 🔥 Firebase Auth & Firestore for user data — clean structure, seamless UX
-- **Stack:** `Flutter` `Dart` `Provider` `REST API` `Firebase` `MVC`
-- ▶️ [Play this stage on GitHub](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/QuickShop)
+## 🚀 Featured Projects
 
-</details>
+### 🐾 PetJo — Pet Adoption App
 
-| Stage | Mission | Enter |
-| :---: | :--- | :---: |
-| 🎯 **STAGE 03** | 💡 [**IdeaVault**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/IdeaVault) — Save & organize ideas | ▶️ |
-| 🎯 **STAGE 04** | 🌦️ [**AtmosScan**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/AtmosScan) — Weather application | ▶️ |
-| 🎯 **STAGE 05** | 🛍️ [**Shop_Market**](https://github.com/Mohammad-Abu-Alhayjaa/Shop_Market) — Flutter shopping app | ▶️ |
+A complete Flutter app for adopting pets, with secure accounts and location-based discovery.
 
----
+- Integrated **Supabase Authentication, Database & Storage** for secure user accounts, pet listings, and image management
+- Implemented **Geolocator and Google Maps** to display pet locations and help users find nearby pets
+- Designed the full UI in **Figma** and implemented it in Flutter for a clean, consistent user experience
+- Features: login & registration · pet posting/editing with images · location display · WhatsApp contact for adoption
+- **Tools:** `Flutter` `Dart` `Supabase` `Provider` `Google Maps API` `Geolocator` `MVC` `Figma`
 
-## 👾 <code>// GAME_HISTORY</code>
+### 🛒 QuickShop — E-Commerce App
 
-<details open>
-<summary><code>💼 QUEST 01 — Flutter Development Trainee · DigiSkills & Ministry of Digital Economy (Jul–Nov 2025)</code></summary>
+A fully functional e-commerce mobile app built with Flutter and MVC architecture.
 
-- Intensive Flutter & Dart program; built production-level apps with Firebase and GetX state management
+- Dynamic product data via **DummyJSON REST API** with **Provider** state management
+- **Multi-language localization** and persistent user preferences via **Shared Preferences**
+- Firebase Authentication and Firestore for user data, focused on clean code and seamless interaction
+- **Tools:** `Flutter` `Dart` `Provider` `REST API` `Localization` `Firebase Auth & Firestore` `MVC`
+- 🔗 [View on GitHub](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/QuickShop)
+
+### 📱 More Mobile Apps
+
+| Project | Description |
+| :--- | :--- |
+| 💡 [**IdeaVault**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/IdeaVault) | App for saving and organizing ideas |
+| 🌦️ [**AtmosScan**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/AtmosScan) | Weather application |
+| 🛍️ [**Shop_Market**](https://github.com/Mohammad-Abu-Alhayjaa/Shop_Market) | Flutter shopping app |
+
+## 💼 Experience & Education
+
+### Flutter Mobile Application Development Trainee
+**DigiSkills & Ministry of Digital Economy** — *in cooperation with Luminus Technical University College*
+`Jul 2025 – Nov 2025`
+
+- Completed an intensive training program focused on Flutter and Dart for mobile application development
+- Built production-level applications using Flutter, Dart, Firebase, and GetX state management
 - Integrated Google Maps API and implemented responsive, performance-optimized UI
-- Developed over **15 Flutter applications** using Firebase and modern UI/UX principles
-- Emphasized clean architecture and scalable state management following Flutter's latest stable guidelines
+- Developed over **15 Flutter applications** utilizing Firebase and modern UI/UX design principles
+- Emphasized clean architecture, scalable state management, and UI/UX best practices following Flutter's latest stable guidelines
 
-</details>
+### International High Diploma in Software Engineering
+**Luminus Technical University College**
+`March 2023 – May 2025`
 
-<details open>
-<summary><code>🎓 QUEST 02 — Education · Luminus Technical University College (2023–2025)</code></summary>
+- Graduated with a grade of **Very Good — GPA: 3.0/4.0**
 
-- International High Diploma in Software Engineering
-- Graduated with grade of **Very Good — GPA: 3.0/4.0**
+### 📜 Courses & Certifications
 
-</details>
+- **Front-End Web Development Course** — HTUx, Al Hussein Technical University · `Jan 2025 – Jun 2025`
+- **Front-End Development with React.js and JavaScript** — Luminus Technical · `Sep 2023 – Oct 2023`
+- **Cyber Warriors** — National Cyber Security Center of Jordan · `Jun 2024` (40 hours: CTF, network security, cryptography, ethical hacking)
+- **Arduino Workshop** — Luminus Technical University College · `Mar 2024`
+- **Metaverse Platforms Seminar** · `Dec 2024`
 
----
-
-## 📊 <code>// POWER_STATS</code>
+## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mohammad-Abu-Alhayjaa&theme=dracula&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Abu-Alhayjaa&theme=dracula&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mohammad-Abu-Alhayjaa&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Abu-Alhayjaa&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohammad-Abu-Alhayjaa&theme=dracula&hide_border=true&area=true&bg_color=0d1117&color=00e5ff&line=a855f7&point=ff2e88" alt="Activity Graph"/>
+  <img src="https://nirzak-streak-stats.vercel.app/?user=Mohammad-Abu-Alhayjaa&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </div>
+
+## 🗣️ Languages
+
+| Language | Level |
+| :--- | :--- |
+| 🇯🇴 Arabic | Native |
+| 🇬🇧 English | Proficient (Reading, Writing & Speaking) |
 
 ---
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🇯🇴_Arabic-Native-FF2E88?style=for-the-badge" alt="Arabic Native"/>
-  <img src="https://img.shields.io/badge/🇬🇧_English-Proficient-A855F7?style=for-the-badge" alt="English Proficient"/>
-</p>
-
-<p align="center">
-  <code>★ GAME SAVED — built with Flutter 💙 · thanks for playing ★</code>
+  <i>"Clean code isn't written by accident — it's built with discipline."</i>
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,55:2a0a4a,100:0d1117&height=100&section=footer&fontSize=20&fontColor=ffffff&text=READY%20PLAYER%20ONE%3F%20LET'S%20BUILD%20AN%20APP.&fontAlignY=60" width="100%" alt="Footer"/>
+  <img src="https://visitcount.itsvg.in/api?id=Mohammad-Abu-Alhayjaa&icon=6&color=0" alt="Visit Count"/>
 </div>
