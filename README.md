@@ -1,43 +1,50 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=190&section=header&text=Mohammad%20Abu-Alhayjaa&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Flutter%20Developer%20%7C%20Clean%20Architecture%20%7C%20UI%2FUX&descAlignY=58" width="100%" alt="Mohammad Abu-Alhayjaa"/>
+</div>
 
-# 👋 Hi, I'm Mohammad Abu-Alhayjaa  
+<p align="center">
+  <a href="https://github.com/Mohammad-Abu-Alhayjaa">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=02569B&center=true&vCenter=true&width=620&lines=Building+high-performance+Flutter+apps;Clean+Architecture+%7C+Smooth+Animations;From+Idea+to+Real+Product+%E2%80%94+UI+%2B+Backend;Turning+messy+code+into+maintainable+systems" alt="Typing SVG"/>
+  </a>
+</p>
 
-💡 Building high-performance Flutter applications with clean architecture and smooth user experiences.<br>
-📘 Exploring advanced animations (Lottie, Rive), performance tuning, and backend integrations.<br>
-🤝 Open to mobile or full-stack collaborations with strong, scalable structure.<br>
-☕ Turning unorganized codebases into clean, maintainable architecture is my favorite morning routine.  
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter_Developer-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter Developer"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/Open_to_Collaborations-2ea44f?style=for-the-badge" alt="Open to Collaborations"/>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammad-abu-alhayjaa)  
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohammad.ahmad.abualhayjaa@gmail.com)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👨‍💻 About Me</h3>
+      <p>I'm a <b>Flutter Developer</b> who loves building fast, clean, and beautiful mobile apps — and turning ideas into real products people actually use.</p>
+      <ul>
+        <li>🔭 Currently building scalable apps with <b>Clean Architecture</b></li>
+        <li>🎨 Exploring advanced animations with <b>Lottie &amp; Rive</b></li>
+        <li>⚡ Focused on <b>performance tuning</b> and smooth user experience</li>
+        <li>🔌 Integrating backends with <b>Firebase &amp; Supabase</b></li>
+        <li>🤝 Open to <b>mobile &amp; full-stack collaborations</b></li>
+        <li>☕ Turning unorganized codebases into clean architecture — my favorite morning routine</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛠️ What I Do Best</h3>
+      <ul>
+        <li>📱 Cross-platform apps with <b>Flutter &amp; Dart</b></li>
+        <li>🛒 E-commerce, maps, weather &amp; utility apps</li>
+        <li>🎨 Pixel-perfect UI from Figma to code</li>
+        <li>🧱 Reusable widgets &amp; maintainable structure</li>
+        <li>🔐 Auth, APIs, state management &amp; local storage</li>
+      </ul>
 
-# 💻 Tech Stack
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
+```dart
+final developer = Developer(
+  name: 'Mohammad Abu-Alhayjaa',
+  role: 'Flutter Developer',
+  stack: ['Flutter', 'Dart', 'Firebase', 'Supabase'],
+  passion: ['Clean Architecture', 'Animations', 'Performance'],
+  coffee: true,
+);
 
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/React-20232A.svg?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-
-
-![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Mohammad-Abu-Alhayjaa&limit=5&theme=neon&combine_all_yearly_contributions=true)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Mohammad-Abu-Alhayjaa&theme=neon&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Mohammad-Abu-Alhayjaa&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Abu-Alhayjaa&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
----
-[![](https://visitcount.itsvg.in/api?id=Mohammad-Abu-Alhayjaa&icon=6&color=0)](https://visitcount.itsvg.in)
+developer.buildGreatApps();
