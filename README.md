@@ -1,16 +1,16 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:2a0a4a,100:02569B&height=210&section=header&text=Mohammad%20Abu-Alhayjaa&fontSize=44&fontColor=ffffff&fontAlignY=32&desc=PRESS%20START%20%E2%80%A2%20PLAYER%201%20%E2%80%A2%20FLUTTER%20DEVELOPER&descAlignY=56&descFontColor=00e5ff" width="100%" alt="Mohammad Abu-Alhayjaa"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:2a0a4a,100:02569B&height=210&section=header&text=Mohammad%20Abu-Alhayjaa&fontSize=44&fontColor=ffffff&fontAlignY=32&desc=FLUTTER%20DEVELOPER%20%E2%80%A2%20DART%20%E2%80%A2%20MOBILE%20APPS%20%E2%80%A2%20AMMAN&descAlignY=56&descFontColor=00e5ff" width="100%" alt="Mohammad Abu-Alhayjaa"/>
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2400&pause=700&color=00E5FF&center=true&vCenter=true&width=640&lines=%F0%9F%95%B9%EF%B8%8F+INSERT+COIN+TO+CONTINUE...;LVL+UP%3A+Flutter+%7C+Dart+%7C+Clean+Architecture;QUEST%3A+Build+15%2B+production-level+apps;BOSS+FIGHT%3A+Performance+%7C+APIs+%7C+UI%2FUX" alt="Press Start"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2400&pause=700&color=00E5FF&center=true&vCenter=true&width=640&lines=%F0%9F%93%B1+Building+cross-platform+Flutter+apps;15%2B+mobile+apps+built+with+Flutter+%26+Dart;Provider+%7C+GetX+%7C+Firebase+%7C+Supabase;Figma+UI+%E2%86%92+Pixel-perfect+Flutter+code" alt="Flutter Developer"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PLAYER_1-FF2E88?style=for-the-badge&logo=gamepad&logoColor=white" alt="Player 1"/>
-  <img src="https://img.shields.io/badge/CLASS-Flutter_Developer-A855F7?style=for-the-badge&logo=flutter&logoColor=white" alt="Class"/>
-  <img src="https://img.shields.io/badge/STATUS-Open_to_Work-00E5FF?style=for-the-badge&logo=code&logoColor=black" alt="Status Open to Work"/>
-  <img src="https://img.shields.io/badge/SERVER-Amman%2C_Jordan-238636?style=for-the-badge&logo=google-maps&logoColor=white" alt="Server Amman"/>
+  <img src="https://img.shields.io/badge/📱_Flutter_Developer-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter Developer"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
+  <img src="https://img.shields.io/badge/Android_%2B_iOS-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android and iOS"/>
+  <img src="https://img.shields.io/badge/STATUS-Open_to_Work-00E5FF?style=for-the-badge&logo=code&logoColor=black" alt="Open to Work"/>
 </p>
 
 <div align="center">
@@ -19,45 +19,93 @@
 
 ---
 
-## 🎮 <code>// CHARACTER_CARD</code>
+## 🎮 <code>// PLAYER_CARD</code>
 
 |                |                                                                            |
 | :--- | :--- |
-| 🪪 **NAME** | Mohammad Abu-Alhayjaa |
-| ⚔️ **CLASS** | Software Engineer · Flutter Developer |
-| 🌍 **ORIGIN** | Amman, Jordan |
-| 🎓 **BACKGROUND** | High Diploma in Software Engineering — Luminus Technical University College (2023–2025) · GPA 3.0/4.0 |
-| 🕹️ **CURRENT QUEST** | Flutter Trainee @ DigiSkills & Ministry of Digital Economy (Jul–Nov 2025) |
+| 🪪 **PLAYER** | Mohammad Abu-Alhayjaa |
+| 📱 **MAIN CLASS** | **Flutter Developer** — Mobile App Developer |
+| ⚔️ **MAIN WEAPON** | **Flutter · Dart** |
+| 🎯 **SPECIALTY** | Cross-platform mobile apps, REST APIs, Firebase & Supabase, responsive UI/UX |
+| 🌍 **BASE / SERVER** | Amman, Jordan |
+| 🎓 **TRAINING** | Flutter Trainee @ DigiSkills & Ministry of Digital Economy (Jul–Nov 2025) |
+| 🏆 **SHIPPED** | **15+ Flutter applications** built during training |
 | 🗣️ **LANGUAGES** | Arabic (Native) · English (Proficient) |
 
-> *"Software Engineer and Mobile App Developer specializing in Flutter, Dart & Java — building responsive, high-performance cross-platform apps with clean, maintainable code."*
+> *"Mobile App Developer specializing in Flutter, Dart & Java — building responsive, high-performance cross-platform applications with clean, maintainable code and modern UI/UX."*
 
 ### 🌟 <code>// ACHIEVEMENTS_UNLOCKED</code>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🏆_15%2B_Flutter_Apps_Built-A855F7?style=for-the-badge" alt="15+ Flutter Apps"/>
-  <img src="https://img.shields.io/badge/🗺️_Google_Maps_API_Mastered-FF2E88?style=for-the-badge" alt="Google Maps API"/>
-  <img src="https://img.shields.io/badge/🎓_High_Diploma_GPA_3.0-00E5FF?style=for-the-badge&logoColor=black" alt="High Diploma"/>
-  <img src="https://img.shields.io/badge/🔌_Firebase_%2B_Supabase_Pro-238636?style=for-the-badge" alt="Firebase Supabase"/>
+  <img src="https://img.shields.io/badge/📱_15%2B_Mobile_Apps_Built-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="15+ Mobile Apps"/>
+  <img src="https://img.shields.io/badge/🗺️_Google_Maps_API-FF2E88?style=for-the-badge" alt="Google Maps API"/>
+  <img src="https://img.shields.io/badge/🔥_Firebase_Pro-A855F7?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/⚡_Supabase_Integ-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase"/>
 </p>
 
 ---
 
-## 🕹️ <code>// SKILL_TREE</code>
+## 📱 <code>// MOBILE_DEV_SETUP</code>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,java,react,js,php,html,css,firebase,supabase,nodejs,git,github,figma&theme=dark&perline=14" alt="Skill Tree"/>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,figma,git,github&theme=dark&perline=7" alt="Flutter Mobile Stack"/>
 </p>
 
-```text
-⚔️  MAIN WEAPON ....... Flutter · Dart · Java
-🛡️  DEFENSE ........... Clean Architecture · MVC · OOP
-🔮  MAGIC / APIS ...... REST API · Google Maps · Firebase · Supabase
-🎨  VISUAL FX ......... Figma → UI/UX in Flutter · Localization
-🌐  SIDE QUEST ........ React.js · JavaScript · PHP · Node.js
-🧠  CONCEPTS .......... Algorithms & Data Structures · Problem Solving
-🤝  PARTY SKILLS ...... Teamwork · Time Management
+### 🗂️ <code>// main.dart — how I build apps</code>
+
+```dart
+import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+
+void main() {
+  runApp(
+    MultiProvider(
+      providers: [
+        ChangeNotifierProvider(create: (_) => AuthProvider()),
+        ChangeNotifierProvider(create: (_) => ProductProvider()),
+      ],
+      child: const MyApp(),
+    ),
+  );
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'Built with Flutter 💙',
+      theme: ThemeData(useMaterial3: true),
+      home: const HomePage(), // responsive & performance-optimized
+    );
+  }
+}
 ```
+
+### 🌳 <code>// MOBILE_SKILL_TREE</code>
+
+```text
+📱 PLATFORM .......... Android & iOS — one Flutter codebase
+🎨 UI DEVELOPMENT .... Responsive, modern UI/UX · Figma → Flutter
+🧠 STATE MANAGEMENT .. Provider · GetX
+🏗️  ARCHITECTURE ..... Clean Architecture · MVC · OOP
+🔥 BACKEND ........... Firebase (Auth · Firestore · Storage)
+⚡ BACKEND ........... Supabase (Auth · Database · Storage)
+🗺️  LOCATION ......... Google Maps API · Geolocator
+🔌 APIs .............. REST APIs (DummyJSON) · Firebase APIs · Supabase APIs
+🌍 FEATURES .......... Localization · Shared Preferences · Image upload
+🛠️  TOOLS ............ Git · GitHub · Figma
+```
+
+### 💻 <code>// ALSO_IN_THE_LOADOUT</code>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,react,js,php,html,css,nodejs&theme=dark&perline=7" alt="Also Java React JS PHP"/>
+</p>
+
+> Java · React.js · JavaScript · PHP · HTML · CSS · Node.js — for web apps when the mission requires it.
 
 ---
 
@@ -77,18 +125,43 @@
 
 ---
 
-## 👾 <code>// GAME_HISTORY</code>
+## 🏁 <code>// SELECT_YOUR_STAGE</code> — Featured Mobile Apps
 
 <details open>
-<summary><code>🎓 QUEST 01 — EDUCATION · Luminus Technical University College (2023–2025)</code></summary>
+<summary><code>🐾 STAGE 01 — PetJo · Pet Adoption App (Flutter)</code></summary>
 
-- International High Diploma in Software Engineering
-- Graduated with grade of **Very Good — GPA: 3.0/4.0**
+- 🔐 **Supabase Auth, Database & Storage** — secure accounts, pet listings & image management
+- 📍 **Geolocator + Google Maps** — show pet locations and find nearby pets
+- 🎨 Full UI designed in **Figma**, implemented in Flutter for a clean, consistent UX
+- ✨ Login/registration · pet posting & editing with images · WhatsApp contact for adoption
+- **Stack:** `Flutter` `Dart` `Supabase` `Provider` `Google Maps API` `Geolocator` `MVC` `Figma`
 
 </details>
 
 <details open>
-<summary><code>💼 QUEST 02 — TRAINING · DigiSkills & Ministry of Digital Economy (Jul–Nov 2025)</code></summary>
+<summary><code>🛒 STAGE 02 — QuickShop · E-Commerce App (Flutter)</code></summary>
+
+- 🛍️ Fully functional e-commerce app with **Flutter & MVC architecture**
+- 🔌 Dynamic products via **DummyJSON REST API** + **Provider** state management
+- 🌍 Multi-language localization + persistent preferences via **Shared Preferences**
+- 🔥 Firebase Auth & Firestore for user data — clean structure, seamless UX
+- **Stack:** `Flutter` `Dart` `Provider` `REST API` `Firebase` `MVC`
+- ▶️ [Play this stage on GitHub](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/QuickShop)
+
+</details>
+
+| Stage | Mission | Enter |
+| :---: | :--- | :---: |
+| 🎯 **STAGE 03** | 💡 [**IdeaVault**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/IdeaVault) — Save & organize ideas | ▶️ |
+| 🎯 **STAGE 04** | 🌦️ [**AtmosScan**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/AtmosScan) — Weather application | ▶️ |
+| 🎯 **STAGE 05** | 🛍️ [**Shop_Market**](https://github.com/Mohammad-Abu-Alhayjaa/Shop_Market) — Flutter shopping app | ▶️ |
+
+---
+
+## 👾 <code>// GAME_HISTORY</code>
+
+<details open>
+<summary><code>💼 QUEST 01 — Flutter Development Trainee · DigiSkills & Ministry of Digital Economy (Jul–Nov 2025)</code></summary>
 
 - Intensive Flutter & Dart program; built production-level apps with Firebase and GetX state management
 - Integrated Google Maps API and implemented responsive, performance-optimized UI
@@ -97,16 +170,13 @@
 
 </details>
 
----
+<details open>
+<summary><code>🎓 QUEST 02 — Education · Luminus Technical University College (2023–2025)</code></summary>
 
-## 🏁 <code>// SELECT_YOUR_STAGE</code> — Featured Projects
+- International High Diploma in Software Engineering
+- Graduated with grade of **Very Good — GPA: 3.0/4.0**
 
-| Stage | Mission | Enter |
-| :---: | :--- | :---: |
-| 🎯 **STAGE 01** | 🛒 [**QuickShop**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/QuickShop) — Flutter e-commerce app | ▶️ |
-| 🎯 **STAGE 02** | 💡 [**IdeaVault**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/IdeaVault) — Save & organize your ideas | ▶️ |
-| 🎯 **STAGE 03** | 🌦️ [**AtmosScan**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/AtmosScan) — Weather application | ▶️ |
-| 🎯 **STAGE 04** | 🛍️ [**Shop_Market**](https://github.com/Mohammad-Abu-Alhayjaa/Shop_Market) — Flutter shopping app | ▶️ |
+</details>
 
 ---
 
@@ -129,9 +199,9 @@
 </p>
 
 <p align="center">
-  <code>★ GAME SAVED — THANKS FOR PLAYING ★</code>
+  <code>★ GAME SAVED — built with Flutter 💙 · thanks for playing ★</code>
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,55:2a0a4a,100:0d1117&height=100&section=footer&fontSize=20&fontColor=ffffff&text=GAME%20OVER%3F%20NEVER.%20JUST%20LEVEL%20UP.&fontAlignY=60" width="100%" alt="Footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,55:2a0a4a,100:0d1117&height=100&section=footer&fontSize=20&fontColor=ffffff&text=READY%20PLAYER%20ONE%3F%20LET'S%20BUILD%20AN%20APP.&fontAlignY=60" width="100%" alt="Footer"/>
 </div>
