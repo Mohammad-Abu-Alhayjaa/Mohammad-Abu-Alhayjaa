@@ -11,25 +11,44 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Flutter_Developer-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter Developer"/>
   <img src="https://img.shields.io/badge/Software_Engineer-2ea44f?style=for-the-badge" alt="Software Engineer"/>
+  <img src="https://img.shields.io/badge/Open_to_Work-238636?style=for-the-badge&logo=code&logoColor=white" alt="Open to Work"/>
   <img src="https://img.shields.io/badge/Amman%2C_Jordan-E34F26?style=for-the-badge&logo=google-maps&logoColor=white" alt="Amman, Jordan"/>
 </p>
+
+<div align="center">
+
+```text
+$ whoami
+> mohammad.abu-alhayjaa — Software Engineer | Flutter Developer
+
+$ cat mission.txt
+> "I strive to write clean code and follow development
+>  best practices to ensure a high-quality product."
+```
+
+</div>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>👨‍💻 About Me</h3>
+      <h3><code>&lt;// About_Me /&gt;</code></h3>
       <p>Software Engineer and Mobile App Developer specializing in <b>Flutter, Dart &amp; Java</b>, with experience building responsive, high-performance cross-platform applications — front-end interfaces, API integrations, and clean, maintainable code following modern best practices.</p>
-      <ul>
-        <li>🎓 <b>International High Diploma in Software Engineering</b> — Luminus Technical University College (2023–2025), GPA 3.0/4.0</li>
-        <li>💼 Flutter Trainee at <b>DigiSkills &amp; Ministry of Digital Economy</b> (Jul–Nov 2025)</li>
-        <li>📱 Built <b>15+ Flutter applications</b> with Firebase and modern UI/UX</li>
-        <li>🗺️ Integrated <b>Google Maps API</b> with responsive, optimized UI</li>
-        <li>🌐 Also build web apps with <b>React.js, JavaScript &amp; PHP</b></li>
-        <li>🤝 Team player passionate about solving technical problems with smart solutions</li>
-      </ul>
+
+```text
+$ ./about --detailed
+
+🎓 education  → International High Diploma in Software Engineering
+                Luminus Technical University College (2023–2025) · GPA 3.0/4.0
+💼 experience → Flutter Trainee @ DigiSkills & Ministry of Digital Economy
+                (Jul–Nov 2025)
+📱 shipped    → 15+ Flutter applications with Firebase & modern UI/UX
+🗺️  maps      → Integrated Google Maps API with optimized UI
+🌐 also       → Web apps with React.js, JavaScript & PHP
+🤝 mindset    → Team player · problem-solver · clean-code advocate
+```
     </td>
     <td width="50%" valign="top">
-      <h3>🛠️ What I Do Best</h3>
+      <h3><code>&lt;// What_I_Do_Best /&gt;</code></h3>
       <ul>
         <li>📱 Cross-platform apps with <b>Flutter &amp; Dart</b></li>
         <li>🧱 Clean / MVC architecture &amp; scalable state management (<b>Provider, GetX</b>)</li>
@@ -38,28 +57,31 @@
         <li>🌍 Multi-language localization &amp; user preferences</li>
         <li>⚡ Performance-optimized, responsive user experiences</li>
       </ul>
-      <pre><code>final developer = Developer(
-  name: 'Mohammad Abu-Alhayjaa',
-  title: 'Software Engineer | Flutter Developer',
-  location: 'Amman, Jordan',
-  education: 'High Diploma in Software Engineering',
-  stack: ['Flutter', 'Dart', 'Java', 'React.js', 'Firebase'],
-  apis: ['REST API', 'Google Maps', 'Supabase'],
-  languages: ['Arabic (Native)', 'English (Proficient)'],
-);
 
-developer.buildGreatApps();</code></pre>
+```dart
+import 'developer.dart';
+
+void main() {
+  final developer = Developer(
+    name: 'Mohammad Abu-Alhayjaa',
+    title: 'Software Engineer | Flutter Developer',
+    location: 'Amman, Jordan',
+    education: 'High Diploma in Software Engineering',
+    stack: ['Flutter', 'Dart', 'Java', 'React.js', 'Firebase'],
+    apis: ['REST API', 'Google Maps', 'Supabase'],
+    languages: ['Arabic (Native)', 'English (Proficient)'],
+  );
+
+  developer.buildGreatApps(); // clean code only ✨
+}
+```
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <i>"I strive to write clean code and follow development best practices to ensure a high-quality product."</i>
-</p>
-
 ---
 
-## 🌐 Socials
+## <code>// 01. Socials</code>
 
 <p align="left">
   <a href="https://linkedin.com/in/mohammad-abu-alhayjaa" target="_blank">
@@ -73,62 +95,56 @@ developer.buildGreatApps();</code></pre>
   </a>
 </p>
 
-## 💻 Tech Stack
+## <code>// 02. Tech_Stack</code>
 
-**Programming Languages**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,java,react,js,php,html,css,firebase,supabase,nodejs,git,github,figma&theme=dark&perline=14" alt="Tech Stack"/>
+</p>
 
-![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![PHP](https://img.shields.io/badge/PHP-777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+```text
+languages/    Dart · Java · JavaScript · PHP · HTML · CSS
+frameworks/   Flutter · React.js · Node.js
+backend/      Firebase · Supabase · MySQL
+integrations/ Google Maps API · Firebase APIs · Supabase APIs · REST APIs (DummyJSON)
+concepts/     Algorithms & Data Structures · OOP · MVC Architecture · UI/UX Principles · Problem Solving
+tools/        Git · GitHub · Figma
+soft-skills/  Teamwork · Time Management · Problem Solving
+```
 
-**Frameworks & Tools**
+## <code>// 03. Experience_&_Education</code>
 
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A.svg?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-
-**APIs & Integrations:** Google Maps API · Firebase APIs · Supabase APIs · REST APIs (DummyJSON)
-
-**Concepts:** Algorithms & Data Structures · OOP · MVC Architecture · UI/UX Principles · Problem Solving
-
-**Soft Skills:** Teamwork · Time Management · Problem Solving
-
-## 🎓 Experience & Education
-
-### 💼 Work Experience
-
-**Flutter Mobile Application Development Trainee** — DigiSkills & Ministry of Digital Economy
-*in cooperation with Luminus Technical University College*
-`Jul 2025 – Nov 2025`
+> ### 💼 `Work Experience`
+> **Flutter Mobile Application Development Trainee** — DigiSkills & Ministry of Digital Economy
+> *in cooperation with Luminus Technical University College* · `Jul 2025 – Nov 2025`
 
 - Intensive Flutter & Dart program; built production-level apps with Firebase and GetX state management
 - Integrated Google Maps API and implemented responsive, performance-optimized UI
 - Developed over **15 Flutter applications** using Firebase and modern UI/UX principles
 - Emphasized clean architecture and scalable state management following Flutter's latest stable guidelines
 
-### 🎓 Education
+> ### 🎓 `Education`
+> **International High Diploma in Software Engineering** — Luminus Technical University College · `March 2023 – May 2025`
+>
+> Graduated with grade of **Very Good — GPA: 3.0/4.0**
 
-**International High Diploma in Software Engineering** — Luminus Technical University College
-`March 2023 – May 2025`
+## <code>// 04. Featured_Projects</code>
 
-- Graduated with grade of **Very Good — GPA: 3.0/4.0**
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| 🛒 [**QuickShop**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/QuickShop) | Flutter e-commerce app | `Flutter` `Dart` |
+| 💡 [**IdeaVault**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/IdeaVault) | App for saving and organizing ideas | `Flutter` `Dart` |
+| 🌦️ [**AtmosScan**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/AtmosScan) | Weather application | `Flutter` `Dart` |
+| 🛍️ [**Shop_Market**](https://github.com/Mohammad-Abu-Alhayjaa/Shop_Market) | Flutter shopping app | `Flutter` `Dart` |
 
-## 🚀 Featured Projects
+## <code>// 05. Languages</code>
 
-- 🛒 [**QuickShop**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/QuickShop) — Flutter e-commerce app
-- 💡 [**IdeaVault**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/IdeaVault) — App for saving and organizing ideas
-- 🌦️ [**AtmosScan**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/AtmosScan) — Weather application
-- 🛍️ [**Shop_Market**](https://github.com/Mohammad-Abu-Alhayjaa/Shop_Market) — Flutter shopping app
+| Language | Level | Proficiency |
+| :--- | :--- | :--- |
+| 🇯🇴 Arabic | Native | `██████████` 100% |
+| 🇬🇧 English | Proficient (Reading, Writing & Speaking) | `████████░░` 80% |
 
-## 🗣️ Languages
+---
 
-- **Arabic:** Native
-- **English:** Proficient (Reading, Writing & Speaking)
+<p align="center">
+  <code>$ git commit -m "thanks-for-visiting" && git push origin main ✨</code>
+</p>
