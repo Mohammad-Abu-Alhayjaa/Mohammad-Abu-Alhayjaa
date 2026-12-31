@@ -1,194 +1,189 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=210&section=header&text=Mohammad%20Abu-Alhayjaa&fontSize=44&fontColor=ffffff&fontAlignY=32&desc=Flutter%20Developer%20%7C%20Dart%20%7C%20Mobile%20App%20Development%20%7C%20Amman%2C%20Jordan&descAlignY=58" width="100%" alt="Mohammad Abu-Alhayjaa"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:ec4899,100:06b6d4&height=220&section=header&text=Mohammad%20Abu-Alhayja'a&fontSize=44&fontColor=ffffff&fontAlignY=30&desc=Flutter%20%26%20Mobile%20App%20Developer%20%E2%80%94%20Clean%20Architecture%20%C2%B7%20Firebase%20%C2%B7%20REST%20APIs&descAlignY=56&descFontColor=ffffff" width="100%" alt="Mohammad Abu-Alhayja'a"/>
 </div>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/●_Open_to_Opportunities-06b6d4?style=for-the-badge&logoColor=white" alt="Open to Opportunities"/>
+  <img src="https://img.shields.io/badge/📍_Amman%2C_Jordan-4f46e5?style=for-the-badge&logoColor=white" alt="Amman, Jordan"/>
+</p>
+
+<p align="center">
   <a href="https://github.com/Mohammad-Abu-Alhayjaa">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=800&color=02569B&center=true&vCenter=true&width=640&lines=Building+cross-platform+mobile+apps+with+Flutter;15%2B+Flutter+applications+built+with+Dart;Provider+%7C+GetX+%7C+Firebase+%7C+Supabase;Figma+UI+%E2%86%92+Pixel-perfect+Flutter+code" alt="Flutter Developer"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Syne&weight=700&size=22&duration=2600&pause=800&color=818CF8&center=true&vCenter=true&width=640&lines=Flutter+%26+Mobile+App+Developer;Clean+Architecture+%C2%B7+Firebase+%C2%B7+REST+APIs;15%2B+Flutter+Apps+Built" alt="Typing SVG"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter_Developer-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter Developer"/>
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-  <img src="https://img.shields.io/badge/Android_%2B_iOS-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android and iOS"/>
-  <img src="https://img.shields.io/badge/Open_to_Work-238636?style=for-the-badge" alt="Open to Work"/>
-</p>
-
-## 👋 About Me
-
-Software Engineer and **Mobile App Developer** specializing in **Flutter, Dart & Java** — experienced in building front-end interfaces, integrating APIs, and developing responsive, high-performance cross-platform applications (Android & iOS) with clean, maintainable code following modern best practices.
-
-- 🎓 **International High Diploma in Software Engineering** — Luminus Technical University College (2023–2025), GPA: 3.0/4.0
-- 💼 **Flutter Mobile Application Development Trainee** — DigiSkills & Ministry of Digital Economy (Jul–Nov 2025)
-- 📱 Developed over **15 Flutter applications** using Firebase and modern UI/UX design principles
-- 🗺️ Integrated **Google Maps API** and implemented responsive, performance-optimized UI
-- 🌐 Also build web applications with **React.js, JavaScript & PHP**
-- 🤝 Team player with a passion for solving technical problems and creating smart solutions that meet user needs
-
-**What I do best:**
-
-- 📱 Cross-platform mobile apps with **Flutter & Dart**
-- 🧱 Clean / MVC architecture and scalable state management (**Provider, GetX**)
-- 🔌 REST API, **Firebase & Supabase** integrations (Auth, Database, Storage)
-- 🎨 Full UI design in Figma → pixel-perfect Flutter implementation
-- 🌍 Multi-language localization and persistent user preferences
-- ⚡ Performance-optimized, responsive user experiences
-
-### 📱 How I build apps — `main.dart`
-
-```dart
-import 'package:flutter/material.dart';
-import 'package:provider/provider.dart';
-
-void main() {
-  runApp(
-    MultiProvider(
-      providers: [
-        ChangeNotifierProvider(create: (_) => AuthProvider()),
-        ChangeNotifierProvider(create: (_) => ProductProvider()),
-      ],
-      child: const MyApp(),
-    ),
-  );
-}
-
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      title: 'Built with Flutter',
-      theme: ThemeData(useMaterial3: true),
-      home: const HomePage(),
-    );
-  }
-}
-```
-
-## 🌐 Connect With Me
-
-<p align="left">
-  <a href="https://linkedin.com/in/mohammad-abu-alhayjaa" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://github.com/Mohammad-Abu-Alhayjaa?tab=repositories">
+    <img src="https://img.shields.io/badge/View_Projects-ec4899?style=for-the-badge&logo=github&logoColor=white" alt="View Projects"/>
   </a>
-  <a href="mailto:mohammad.ahmad.abualhayjaa@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <a href="mailto:mohammad.ahmad.abualhayjaa@gmail.com">
+    <img src="https://img.shields.io/badge/Get_In_Touch-06b6d4?style=for-the-badge&logo=gmail&logoColor=white" alt="Get In Touch"/>
   </a>
-  <a href="https://github.com/Mohammad-Abu-Alhayjaa" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <a href="https://mohammad-abu-alhayjaa.github.io/Mohammad-Abu-Alhayja-a/">
+    <img src="https://img.shields.io/badge/🌐_Live_Portfolio-4f46e5?style=for-the-badge&logoColor=white" alt="Live Portfolio"/>
   </a>
 </p>
 
-## 💻 Tech Stack
-
-**Mobile Development — Primary Stack**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,figma,git,github&theme=light&perline=7" alt="Flutter Mobile Stack"/>
+<p align="center">
+  <img src="https://img.shields.io/badge/15%2B-Flutter_Apps-4f46e5?style=for-the-badge" alt="15+ Flutter Apps"/>
+  <img src="https://img.shields.io/badge/3-Featured_Projects-ec4899?style=for-the-badge" alt="3 Featured Projects"/>
+  <img src="https://img.shields.io/badge/Flutter_Developer-Amman%2C_JO-06b6d4?style=for-the-badge" alt="Flutter Developer Amman JO"/>
 </p>
 
-**Also Experienced With**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,react,js,php,html,css,nodejs&theme=light&perline=7" alt="Java React JavaScript PHP"/>
+<p align="center">
+  <code>FLUTTER • DART • FIREBASE • SUPABASE • REACT.JS • REST APIS • CLEAN ARCHITECTURE • GETX • PROVIDER • GOOGLE MAPS API • GIT / GITHUB • FIGMA • SQFLITE • NODE.JS • PHP • MVC ARCHITECTURE</code>
 </p>
 
-```text
-Mobile            Flutter · Dart · Android & iOS
-State Management  Provider · GetX
-Backend           Firebase (Auth · Firestore · Storage) · Supabase (Auth · Database · Storage)
-APIs              REST APIs (DummyJSON) · Google Maps API · Geolocator
-Architecture      Clean Architecture · MVC · OOP
-Design            Figma · UI/UX Principles · Localization
-Web (also)        React.js · JavaScript · PHP · Node.js · HTML · CSS
-Concepts          Algorithms & Data Structures · Problem Solving
-Tools             Git · GitHub · Figma
-Soft Skills       Teamwork · Time Management · Problem Solving
-```
+---
 
-## 🚀 Featured Projects
+### TECHNICAL ARSENAL
+
+## Skills & Technologies
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase,react,js,html,css,figma,git,github,nodejs,php,java,vscode&theme=dark&perline=15" alt="Skills"/>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>📱 MOBILE DEVELOPMENT</b>
+      <ul>
+        <li>Flutter · Dart</li>
+        <li>GetX · Provider</li>
+        <li>Clean Architecture · MVC</li>
+        <li>Geolocator · Shared Preferences · SQFlite</li>
+        <li>Localization (intl)</li>
+      </ul>
+      <b>🎨 WEB & UI</b>
+      <ul>
+        <li>React.js · JavaScript · HTML / CSS</li>
+        <li>Figma · UI/UX Principles</li>
+        <li>Responsive Design</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <b>🔥 BACKEND & SERVICES</b>
+      <ul>
+        <li>Firebase Auth · Firestore · Firebase Storage</li>
+        <li>Supabase</li>
+        <li>REST APIs · Google Maps API</li>
+        <li>Node.js · PHP</li>
+      </ul>
+      <b>🛠️ TOOLS & LANGUAGES</b>
+      <ul>
+        <li>Git / GitHub · VS Code</li>
+        <li>Java · OOP · Data Structures</li>
+        <li>Arduino</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+### WORK HISTORY
+
+## Experience
+
+### Flutter Mobile Application Development Trainee
+**DigiSkills & Ministry of Digital Economy · Luminus Technical University College · Amman, Jordan**
+`Jul 2025 – Nov 2025`
+
+Completed an intensive training program focused on Flutter and Dart for production-level mobile app development. Built **15+ Flutter applications** using Firebase, integrated Google Maps API, and implemented responsive, performance-optimized UI following clean architecture and modern UI/UX principles.
+
+`Flutter` `Dart` `Firebase` `GetX` `Google Maps API` `Clean Architecture` `UI/UX`
+
+---
+
+### FEATURED WORK
+
+## Projects
 
 ### 🐾 PetJo — Pet Adoption App
 
-A complete Flutter app for adopting pets, with secure accounts and location-based discovery.
+A full-featured pet adoption platform. Users can post, edit, and browse pets with images and locations. Integrated Supabase Auth, Database and Storage for secure user accounts and image management, and used Geolocator + Google Maps to display pet locations and find nearby pets. Full UI designed in Figma and implemented in Flutter.
 
-- Integrated **Supabase Authentication, Database & Storage** for secure user accounts, pet listings, and image management
-- Implemented **Geolocator and Google Maps** to display pet locations and help users find nearby pets
-- Designed the full UI in **Figma** and implemented it in Flutter for a clean, consistent user experience
-- Features: login & registration · pet posting/editing with images · location display · WhatsApp contact for adoption
-- **Tools:** `Flutter` `Dart` `Supabase` `Provider` `Google Maps API` `Geolocator` `MVC` `Figma`
+`Flutter` `Dart` `Supabase` `Firebase` `Google Maps API` `Geolocator` `Provider` `MVC` `Figma`
 
 ### 🛒 QuickShop — E-Commerce App
 
-A fully functional e-commerce mobile app built with Flutter and MVC architecture.
+A fully functional e-commerce mobile application built with Flutter and MVC architecture. Integrated DummyJSON REST API for dynamic product retrieval, Firebase Auth and Firestore, multi-language localization, and Shared Preferences for user preferences.
 
-- Dynamic product data via **DummyJSON REST API** with **Provider** state management
-- **Multi-language localization** and persistent user preferences via **Shared Preferences**
-- Firebase Authentication and Firestore for user data, focused on clean code and seamless interaction
-- **Tools:** `Flutter` `Dart` `Provider` `REST API` `Localization` `Firebase Auth & Firestore` `MVC`
-- 🔗 [View on GitHub](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/QuickShop)
+`Flutter` `Dart` `Provider` `REST API` `Firebase Auth` `Firestore` `Localization` `Shared Prefs` `MVC`
 
-### 📱 More Mobile Apps
+🔗 [GitHub](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/QuickShop)
 
-| Project | Description |
-| :--- | :--- |
-| 💡 [**IdeaVault**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/IdeaVault) | App for saving and organizing ideas |
-| 🌦️ [**AtmosScan**](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/AtmosScan) | Weather application |
-| 🛍️ [**Shop_Market**](https://github.com/Mohammad-Abu-Alhayjaa/Shop_Market) | Flutter shopping app |
+### 💡 IdeaVault — Note-Taking App
 
-## 💼 Experience & Education
+A lightweight, fully localized note-taking app built with Flutter. Supports creating, managing, and deleting notes with local persistence via SQFlite, with a clean UI following MVC architecture.
 
-### Flutter Mobile Application Development Trainee
-**DigiSkills & Ministry of Digital Economy** — *in cooperation with Luminus Technical University College*
-`Jul 2025 – Nov 2025`
+`Flutter` `Dart` `SQFlite` `Localization (intl)` `MVC`
 
-- Completed an intensive training program focused on Flutter and Dart for mobile application development
-- Built production-level applications using Flutter, Dart, Firebase, and GetX state management
-- Integrated Google Maps API and implemented responsive, performance-optimized UI
-- Developed over **15 Flutter applications** utilizing Firebase and modern UI/UX design principles
-- Emphasized clean architecture, scalable state management, and UI/UX best practices following Flutter's latest stable guidelines
+🔗 [GitHub](https://github.com/Flutter-Project-by-Mohammad-Abu-Alhijaa/IdeaVault)
 
-### International High Diploma in Software Engineering
-**Luminus Technical University College**
-`March 2023 – May 2025`
+---
 
-- Graduated with a grade of **Very Good — GPA: 3.0/4.0**
+### BACKGROUND
 
-### 📜 Courses & Certifications
+## Education & Certifications
 
-- **Front-End Web Development Course** — HTUx, Al Hussein Technical University · `Jan 2025 – Jun 2025`
-- **Front-End Development with React.js and JavaScript** — Luminus Technical · `Sep 2023 – Oct 2023`
-- **Cyber Warriors** — National Cyber Security Center of Jordan · `Jun 2024` (40 hours: CTF, network security, cryptography, ethical hacking)
-- **Arduino Workshop** — Luminus Technical University College · `Mar 2024`
-- **Metaverse Platforms Seminar** · `Dec 2024`
+### 🎓 International High Diploma in Software Engineering
+**Luminus Technical University College** · `March 2023 – May 2025 · Amman, Jordan`
+GPA: **3.0 / 4.0 — Very Good**
+
+**🗣️ Languages**
+- 🇯🇴 **Arabic** — Native Speaker
+- 🇬🇧 **English** — Proficient (Reading / Writing / Speaking)
+
+**📜 Certifications & Courses**
+- **Front-End Web Development Course** — HTUx, Al Hussein Technical University · `Jan–Jun 2025`
+- **Front-End Development with React.js & JavaScript** — Luminus Technical University College · `Sep–Oct 2023`
+- **Cyber Warriors — CTF & Cybersecurity Training** — National Cyber Security Center of Jordan · `June 2024 · 40 Hours`
+- **Arduino Workshop — Embedded Systems** — Luminus Technical University College · `March 2024`
+- **Metaverse Platforms Seminar** — Guest Lecture by Eng. Thaer Al-Fararjah · `December 2024`
+
+---
 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mohammad-Abu-Alhayjaa&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Abu-Alhayjaa&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Mohammad-Abu-Alhayjaa&bg_color=080a12&title_color=818cf8&text_color=e2e8f0&icon_color=06b6d4&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Abu-Alhayjaa&bg_color=080a12&title_color=818cf8&text_color=e2e8f0&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages"/>
 </div>
 
 <div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Mohammad-Abu-Alhayjaa&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohammad-Abu-Alhayjaa&bg_color=080a12&color=94a3b8&line=ec4899&point=06b6d4&hide_border=true&area=true" alt="Activity Graph"/>
 </div>
-
-## 🗣️ Languages
-
-| Language | Level |
-| :--- | :--- |
-| 🇯🇴 Arabic | Native |
-| 🇬🇧 English | Proficient (Reading, Writing & Speaking) |
 
 ---
 
-<p align="center">
-  <i>"Clean code isn't written by accident — it's built with discipline."</i>
-</p>
+### LET'S CONNECT
+
+## Get In Touch
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      📧 <b>EMAIL</b><br/>
+      <a href="mailto:mohammad.ahmad.abualhayjaa@gmail.com">mohammad.ahmad.abualhayjaa@gmail.com</a><br/><br/>
+      💼 <b>LINKEDIN</b><br/>
+      <a href="https://linkedin.com/in/mohammad-abu-alhayjaa">linkedin.com/mohammad-abu-alhayjaa</a><br/><br/>
+      🌐 <b>PORTFOLIO</b><br/>
+      <a href="https://mohammad-abu-alhayjaa.github.io/Mohammad-Abu-Alhayja-a/">mohammad-abu-alhayjaa.github.io</a>
+    </td>
+    <td width="50%" valign="top">
+      🐙 <b>GITHUB</b><br/>
+      <a href="https://github.com/Mohammad-Abu-Alhayjaa">github.com/Mohammad-Abu-Alhayjaa</a><br/><br/>
+      📍 <b>LOCATION</b><br/>
+      Amman, Jordan<br/><br/>
+      ✅ <b>AVAILABILITY</b><br/>
+      Open to Remote & Internship Roles
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-  <img src="https://visitcount.itsvg.in/api?id=Mohammad-Abu-Alhayjaa&icon=6&color=0" alt="Visit Count"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:ec4899,100:4f46e5&height=110&section=footer&fontSize=16&fontColor=ffffff&text=Designed%20%26%20Built%20by%20Mohammad%20Abu-Alhayja'a%20%C2%B7%20Amman%2C%20Jordan%20%C2%B7%202025&fontAlignY=60" width="100%" alt="Footer"/>
 </div>
